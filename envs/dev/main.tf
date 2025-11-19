@@ -7,11 +7,8 @@ locals {
     Env     = var.env
   }
 }
-# Este módulo debe incluir la carpeta core/ y modules/
 module "infra" {
   source = "../../modules/infra"
-
-  # variables que existen en variables.tf
   project                  = var.project
   env                      = var.env
   lambda_artifacts_bucket  = var.lambda_artifacts_bucket

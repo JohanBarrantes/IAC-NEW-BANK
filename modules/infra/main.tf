@@ -89,7 +89,6 @@ module "dynamodb" {
 
 ############################
 # Lambdas (core + customer)
-# El módulo lambda devolverá los ARNs y nombres para usar en APIGW
 ############################
 module "lambda" {
   source = "../backend/lambda"
@@ -111,7 +110,7 @@ module "lambda" {
 }
 
 ############################
-# API Gateway (HTTP API) integrando las 2 lambdas
+# API Gateway (HTTP API) 
 ############################
 module "apigateway" {
   source = "../backend/apigateway"

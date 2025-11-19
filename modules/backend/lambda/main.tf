@@ -37,7 +37,6 @@ resource "aws_lambda_function" "customer" {
   handler       = var.handler_customer  
   runtime       = var.runtime
   timeout = 60
-  # Código en S3
   s3_bucket = var.lambda_artifacts_bucket
   s3_key    = var.customer_s3_key
 
