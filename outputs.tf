@@ -1,0 +1,1 @@
+# Outputs comunes (rellenados por envs/dev outputs)
